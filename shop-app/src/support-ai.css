@@ -1,0 +1,188 @@
+.support-suggestions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 11px 14px 10px;
+  border-bottom: 1px solid rgba(219, 204, 245, .08);
+  background: rgba(23, 19, 31, .55);
+}
+
+.support-suggestions > div:first-child {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.support-suggestions > div:first-child b {
+  color: #dfcdf5;
+  font-size: 9px;
+}
+
+.support-suggestions > div:first-child span {
+  color: #898194;
+  font-size: 8px;
+}
+
+.support-suggestion-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.support-suggestion-list button {
+  min-height: 28px;
+  padding: 5px 9px;
+  border: 1px solid rgba(189, 150, 235, .17);
+  border-radius: 999px;
+  color: #cfc0e1;
+  background: rgba(119, 78, 167, .12);
+  font: inherit;
+  font-size: 8px;
+  line-height: 1.35;
+  cursor: pointer;
+  transition: border-color .16s ease, background .16s ease, color .16s ease;
+}
+
+.support-suggestion-list button:hover:not(:disabled),
+.support-suggestion-list button:focus-visible {
+  border-color: rgba(199, 158, 245, .5);
+  color: #fff;
+  background: rgba(132, 85, 192, .25);
+  outline: none;
+}
+
+.support-suggestion-list button:disabled {
+  opacity: .5;
+  cursor: default;
+}
+
+.support-inbox-switch {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px;
+  margin: 0 0 10px;
+  padding: 4px;
+  border: 1px solid rgba(220, 204, 247, .1);
+  border-radius: 10px;
+  background: rgba(10, 9, 15, .65);
+}
+
+.support-inbox-switch button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 31px;
+  padding: 5px;
+  border: 0;
+  border-radius: 7px;
+  color: #9f96ad;
+  background: transparent;
+  font: inherit;
+  font-size: 8px;
+  cursor: pointer;
+}
+
+.support-inbox-switch button.active {
+  color: #f1e8ff;
+  background: rgba(134, 82, 201, .25);
+}
+
+.support-inbox-switch button span {
+  display: grid;
+  min-width: 17px;
+  height: 17px;
+  place-items: center;
+  border-radius: 999px;
+  color: #e6d4ff;
+  background: rgba(158, 110, 217, .23);
+  font-size: 8px;
+}
+
+.support-team-actions,
+.support-escalate-prompt {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+  padding: 9px 13px;
+  border-bottom: 1px solid rgba(219, 204, 245, .08);
+  background: rgba(23, 19, 31, .5);
+}
+
+.support-team-actions button,
+.support-escalate-prompt button {
+  min-height: 30px;
+  padding: 5px 10px;
+  border: 1px solid rgba(189, 150, 235, .2);
+  border-radius: 8px;
+  color: #eadcff;
+  background: rgba(119, 78, 167, .2);
+  font: inherit;
+  font-size: 8px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.support-team-actions button:hover:not(:disabled),
+.support-escalate-prompt button:hover:not(:disabled) {
+  background: rgba(132, 85, 192, .36);
+}
+
+.support-team-actions button:disabled,
+.support-escalate-prompt button:disabled {
+  opacity: .5;
+  cursor: default;
+}
+
+.support-team-actions .close-ticket-action {
+  margin-left: auto;
+  border-color: rgba(219, 91, 112, .25);
+  color: #ffc2cb;
+  background: rgba(123, 43, 57, .22);
+}
+
+.support-escalate-prompt {
+  justify-content: space-between;
+  color: #c6b7d5;
+  font-size: 9px;
+}
+
+.support-escalate-prompt button {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.message.assistant .message-avatar {
+  border-color: rgba(177, 136, 239, .35);
+  color: #f0e2ff;
+  background: linear-gradient(145deg, #9161cf, #4a2d70);
+}
+
+.message.assistant p {
+  border-color: rgba(164, 119, 224, .2);
+  background: linear-gradient(145deg, rgba(61, 43, 80, .84), rgba(31, 26, 39, .94));
+}
+
+@media (max-width: 680px) {
+  .support-suggestions {
+    gap: 7px;
+    padding: 10px;
+  }
+
+  .support-suggestion-list {
+    gap: 5px;
+  }
+
+  .support-suggestion-list button {
+    min-height: 29px;
+    padding: 5px 8px;
+    font-size: 8px;
+  }
+}
+
+.message-avatar-ai { color:#d7b4ff !important; background:radial-gradient(circle at 35% 25%,#8d62c9,#39204f 76%) !important; border:1px solid rgba(205,166,255,.5); box-shadow:0 0 14px rgba(157,103,220,.3),inset 0 1px rgba(255,255,255,.22); }
+.message-avatar-ai svg { filter:drop-shadow(0 0 5px rgba(196,150,255,.75)); }
+.message-avatar > img { width:100%; height:100%; border-radius:inherit; object-fit:cover; }
